@@ -26,7 +26,7 @@ I'm currently console logging [the image url](https://github.com/phunkren/ajames
 
 
 ## Editor
-https://cards.microlink.io/editor?preset=ajames&image=https%3A%2F%2Fstaging.ajames.dev%2Fmultiple-entry.jpg
+https://cards.microlink.io/editor?preset=ajames&title=Adding%20state%20to%20Storybook%20in%20React&subtitle=June%2029%2C%202019%20%7C%203%20min%20read&image=https%3A%2F%2Fstaging.ajames.dev%2Fstorybook.jpg
 
 ## API
 
