@@ -11,7 +11,7 @@ The micro card **does not** display the custom image:
 
 ### Code
 https://github.com/phunkren/ajames.dev/blob/staging/src/utils/generateMicroCardUrl.js
-https://github.com/phunkren/ajames.dev/blob/staging/src/components/SEO.js#L44
+https://github.com/phunkren/ajames.dev/blob/staging/src/components/SEO.js#L45
 
 ### Url
 https://staging.ajames.dev/blog/2019-06-29-adding-state-to-storybook-in-react
