@@ -1,7 +1,13 @@
 # Problem:
-Currently the micro card displays a custom image in the card editor and when requested in markdown (see below
+Currently the micro card displays a custom image:
+- using the microlink card editor 
+- requested in markdown (see below)
+- visiting the source code's generated url
 
-## Source:
+The micro card **does not** display a custom image: 
+- sharing on social networks
+
+## Source
 
 ### Code
 https://github.com/phunkren/ajames.dev/blob/staging/src/utils/generateMicroCardUrl.js
