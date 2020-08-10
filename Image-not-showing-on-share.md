@@ -1,7 +1,13 @@
+Src code:
+
+https://github.com/phunkren/ajames.dev/blob/staging/src/utils/generateMicroCardUrl.js
+https://github.com/phunkren/ajames.dev/blob/staging/src/components/SEO.js#L44
+
 Blog link:
+
 https://staging.ajames.dev/blog/2020-06-02-multiple-entry-points-in-create-react-app-without-ejecting
 
-I'm console logging the request url. `a` is being sent over the wire.
+I'm console logging the request url (`a` is the returned value that is being sent over the wire).
 
 ```
 a [encoded]: 
