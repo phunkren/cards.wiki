@@ -1,10 +1,10 @@
 # Problem:
-Currently the micro card displays a custom image:
+Currently the micro card displays the custom image:
 - using the microlink card editor 
 - requested in markdown (see below)
 - visiting the source code's generated url
 
-The micro card **does not** display a custom image: 
+The micro card **does not** display the custom image: 
 - sharing on social networks
 
 ## Source
